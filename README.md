@@ -1,6 +1,6 @@
 # 💸 Expense Tracker App
 
-A beautiful Flutter app to track daily expenses with category-based charts, add/edit/delete functionality, and clean UI. This is a great learning project for beginners to explore state management, widgets, and layout design in Flutter.
+A clean and user-friendly Flutter app to track your daily expenses. This app allows users to add, delete, and edit expenses, view category-wise totals, and see spending trends via a dynamic chart. Ideal for beginner Flutter learners!
 
 ---
 
@@ -13,7 +13,7 @@ assets/
     ├── screen 1.jpg
     ├── screen 2.jpg
     ├── screen 3.jpg
-    └── screen 4.jpg
+    └── screen4.jpg
 
 lib/
 ├── main.dart
@@ -36,27 +36,26 @@ lib/
 ## 📸 App Screenshots
 
 ### 🏠 Home Screen
-![Home](assets\icon\screen 1.jpg)
+![Home](assets/icon/screen%201.jpg)
 
 ### ➕ Add Expense
 ![Add Expense](assets/icon/screen%202.jpg)
 
 ### 📊 Chart View
-![Chart](assets/icon/screen%203.jpg)
+![Chart](assets/icon/screen3.jpg)
 
 ### 🗑️ Edit/Delete Expense
-![Edit/Delete](assets/icon/screen%204.jpg)
+![Edit/Delete](assets/icon/screen4.jpg)
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Features
 
-This project is a starting point for learning Flutter app development. It helps you understand:
-
-- State management with `setState`
-- Layout widgets like `Column`, `Row`, and `ListView`
-- Working with `DateTime`, `showDatePicker`, and modals
-- Creating dynamic charts and category filtering
+- Add, edit, and delete expenses
+- Category-wise chart visualization
+- Modal bottom sheet for new expenses
+- Responsive and dynamic UI
+- Beginner-friendly Flutter code structure
 
 ---
 
@@ -65,4 +64,10 @@ This project is a starting point for learning Flutter app development. It helps 
 - [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
 - [Flutter Cookbook](https://docs.flutter.dev/cookbook)
 - [Flutter Official Docs](https://docs.flutter.dev/)
+
+---
+
+## 🧑‍💻 Developer
+
+Made with ❤️ by Sohaib Ahmed Farooqi as a Flutter learning project.
 
