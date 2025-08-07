@@ -45,7 +45,7 @@ lib/
 <img src="assets/icon/screen3.jpg" width="300" alt="Chart View">
 
 ### 🗑️ Edit/Delete Expense
-<img src="assets/icon/screen4.jpg" width="300" alt="Edit/Delete">
+<img src="assets/icon/screen 4.jpg" width="300" alt="Edit/Delete">
 
 
 ---
