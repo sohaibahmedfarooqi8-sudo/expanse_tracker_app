@@ -37,22 +37,27 @@ lib/
 
 <table>
   <tr>
-    <td>
-      <img src="assets/icon/screen%201.jpg" width="300" alt="Home Screen"/>
+    <td align="center" style="padding: 10px;">
+      <img src="assets/icon/screen%201.jpg" width="300" alt="Home Screen"/><br/>
+      <strong>🏠 Home Screen</strong>
     </td>
-    <td>
-      <img src="assets/icon/screen%202.jpg" width="300" alt="Add Expense"/>
+    <td align="center" style="padding: 10px;">
+      <img src="assets/icon/screen%202.jpg" width="300" alt="Add Expense"/><br/>
+      <strong>➕ Add Expense</strong>
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="assets/icon/screen3.jpg" width="300" alt="Chart View"/>
+    <td align="center" style="padding: 20px;">
+      <img src="assets/icon/screen3.jpg" width="300" alt="Chart View"/><br/>
+      <strong>📊 Chart View</strong>
     </td>
-    <td>
-      <img src="assets/icon/screen 4.jpg" width="300" alt="Edit/Delete"/>
+    <td align="center" style="padding: 20px;">
+      <img src="assets/icon/screen4.jpg" width="300" alt="Edit/Delete"/><br/>
+      <strong>🗑️ Edit/Delete</strong>
     </td>
   </tr>
 </table>
+
 
 
 
