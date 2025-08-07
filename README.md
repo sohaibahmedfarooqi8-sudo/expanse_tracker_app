@@ -1,16 +1,68 @@
-# expense_tracker
+# 💸 Expense Tracker App
 
-A new Flutter project.
+A beautiful Flutter app to track daily expenses with category-based charts, add/edit/delete functionality, and clean UI. This is a great learning project for beginners to explore state management, widgets, and layout design in Flutter.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📁 Folder Structure
 
-A few resources to get you started if this is your first Flutter project:
+```
+assets/
+└── icon/
+    ├── FAROOQI.jpg
+    ├── screen 1.jpg
+    ├── screen 2.jpg
+    ├── screen 3.jpg
+    └── screen 4.jpg
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+lib/
+├── main.dart
+├── models/
+│   └── expense.dart
+├── widgets/
+│   ├── chart/
+│   │   ├── chart.dart
+│   │   └── chart_bar.dart
+│   ├── expenses_list/
+│   │   ├── expense_item.dart
+│   │   └── expenses_list.dart
+│   ├── edit_expense.dart
+│   ├── new_expense.dart
+│   └── expenses.dart
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 📸 App Screenshots
+
+### 🏠 Home Screen
+![Home](assets/icon/screen%201.jpg)
+
+### ➕ Add Expense
+![Add Expense](assets/icon/screen%202.jpg)
+
+### 📊 Chart View
+![Chart](assets/icon/screen%203.jpg)
+
+### 🗑️ Edit/Delete Expense
+![Edit/Delete](assets/icon/screen%204.jpg)
+
+---
+
+## 🚀 Getting Started
+
+This project is a starting point for learning Flutter app development. It helps you understand:
+
+- State management with `setState`
+- Layout widgets like `Column`, `Row`, and `ListView`
+- Working with `DateTime`, `showDatePicker`, and modals
+- Creating dynamic charts and category filtering
+
+---
+
+## 📚 Useful Resources
+
+- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Flutter Cookbook](https://docs.flutter.dev/cookbook)
+- [Flutter Official Docs](https://docs.flutter.dev/)
+
