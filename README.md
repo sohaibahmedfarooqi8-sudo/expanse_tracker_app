@@ -36,16 +36,17 @@ lib/
 ## 📸 App Screenshots
 
 ### 🏠 Home Screen
-![Home](assets/icon/screen%201.jpg)
+<img src="assets/icon/screen%201.jpg" width="300" alt="Home Screen">
 
 ### ➕ Add Expense
-![Add Expense](assets/icon/screen%202.jpg)
+<img src="assets/icon/screen%202.jpg" width="300" alt="Add Expense">
 
 ### 📊 Chart View
-![Chart](assets/icon/screen3.jpg)
+<img src="assets/icon/screen3.jpg" width="300" alt="Chart View">
 
 ### 🗑️ Edit/Delete Expense
-![Edit/Delete](assets/icon/screen4.jpg)
+<img src="assets/icon/screen4.jpg" width="300" alt="Edit/Delete">
+
 
 ---
 
