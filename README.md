@@ -35,17 +35,25 @@ lib/
 
 ## 📸 App Screenshots
 
-### 🏠 Home Screen
-<img src="assets/icon/screen%201.jpg" width="300" alt="Home Screen">
+<table>
+  <tr>
+    <td>
+      <img src="assets/icon/screen%201.jpg" width="300" alt="Home Screen"/>
+    </td>
+    <td>
+      <img src="assets/icon/screen%202.jpg" width="300" alt="Add Expense"/>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="assets/icon/screen3.jpg" width="300" alt="Chart View"/>
+    </td>
+    <td>
+      <img src="assets/icon/screen 4.jpg" width="300" alt="Edit/Delete"/>
+    </td>
+  </tr>
+</table>
 
-### ➕ Add Expense
-<img src="assets/icon/screen%202.jpg" width="300" alt="Add Expense">
-
-### 📊 Chart View
-<img src="assets/icon/screen3.jpg" width="300" alt="Chart View">
-
-### 🗑️ Edit/Delete Expense
-<img src="assets/icon/screen 4.jpg" width="300" alt="Edit/Delete">
 
 
 ---
