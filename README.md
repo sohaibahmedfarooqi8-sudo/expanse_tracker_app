@@ -36,7 +36,7 @@ lib/
 ## 📸 App Screenshots
 
 ### 🏠 Home Screen
-![Home](assets/icon/screen%201.jpg)
+![Home](assets\icon\screen 1.jpg)
 
 ### ➕ Add Expense
 ![Add Expense](assets/icon/screen%202.jpg)
